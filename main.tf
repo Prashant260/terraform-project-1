@@ -86,7 +86,7 @@ resource "aws_security_group" "web_sg" {
 }
 }
 
-resource "aws_s3_bucke" "terraform_state" {
+resource "aws_s3_bucket" "terraform_state" {
   bucket = "terraform-state-prashant-2026"
   
   tags {
